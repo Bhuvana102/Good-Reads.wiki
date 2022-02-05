@@ -48,7 +48,7 @@ The below API's are used to fetch the details from database and return it to the
 The Postman commands and sample examples can be viewed here : https://documenter.getpostman.com/view/19432934/UVeGqRHi  
 
 # 1. Get Genre API
-# GET localhost:8080/api/getGenres
+###  GET localhost:8080/api/getGenres
 This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
 
 
