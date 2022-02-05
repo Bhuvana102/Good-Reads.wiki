@@ -32,7 +32,7 @@ Run the below command to run the WebApp Server
 Run the below commands to start the development server.
 > `cd WebApp`
 
-> `ng serve`
+> `ng serve --proxy-config proxy.config.json`
 
 > `cd ../backend`
 
@@ -98,22 +98,22 @@ Sample API usage via POSTMAN
  4. Browse Menu Item
  5. Details of Books
  
- # 1. Login Page Basic Template
-####  https://localhost:4200/login
+ ## 1. Login Page Basic Template
+ ###  https://localhost:4200/login
 This is a basic non-functional and a design oriented login screen implemented to maintain the continuity of the Web Application. User as of Sprint 1 can click on login to enter the Web App.
 
- # 2. Landing Homepage
-####  https://localhost:4200/home
+ ## 2. Landing Homepage
+ ###  https://localhost:4200/home
 The Home Page is the first page post login to Good Reads, and contains basic promotion and interactive content for the users in the form of a carousel and auto slide items. This page can also be accessed from the top right hamburger menu and clicking on Home.
 
- # 3. Top and Side Menu Bar
+ ## 3. Top and Side Menu Bar
 Good Reads is equipped with a top menu bar which is embedded with a hamburger menu icon. A click event on the icon pops a floating Side Draw menu bar holding the key functionalities of Good Reads.
 
-  # 4. Browse Menu Item
+  ## 4. Browse Menu Item
 Browse option is one of the key functions of Good Reads and it enables users to select the Genre of Books which they are looking for. User can select a genre from the provided list, which redirects to the description screen.
 
-  # 5. Details of Books
-####  https://localhost:4200/genre/{Selected Book ID}
+  ## 5. Details of Books
+  ###  https://localhost:4200/genre/{Selected Book ID}
 As the user selects a genre from browse side menu option, the details of the genre are fetched from the backend. We also fetch the books that fall under that particular genre and display the cover pages of the books.
 
 
