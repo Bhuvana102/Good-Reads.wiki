@@ -80,7 +80,7 @@ Sample API usage via POSTMAN
 After the insertion API will return values in JSON format of the information inserted in DB and the ID generated for the book.
 
 # 4. API to fetch Books from the Database tagged with requested GenreID
-### http://localhost:8080/api/fetchGenreBooks?id=5
+## http://localhost:8080/api/fetchGenreBooks?id=5
 
 API will receive a request with Genre ID query in URL string and returns a array of all the books in DB tagged with the requested Genre ID in JSON format.
 
