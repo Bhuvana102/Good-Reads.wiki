@@ -86,7 +86,7 @@ API will receive a request with Genre ID query in URL string and returns a array
 
 Sample API usage via POSTMAN
 
-
+![image](https://user-images.githubusercontent.com/61014960/152610415-8d048b20-9943-4b76-a936-439fdee46489.png)
 
 ### Front End
 
