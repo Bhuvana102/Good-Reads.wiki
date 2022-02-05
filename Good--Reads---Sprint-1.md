@@ -68,7 +68,8 @@ The getGenres/{id} API is used to fetch a particular Genre from the database bas
 Sample API and Sample Output
 ![Get a Particular Genre](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetParticularGenre.png)
 
-3) API to insert books
+# 2. API to Insert books into Database
+### 
 
 ### Front End
 
