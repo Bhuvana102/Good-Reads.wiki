@@ -24,6 +24,9 @@ This project was generated with Angular Material for FrontEnd and Golang for bac
 Run the below commands to setup the node modules
 >`npm install && ng build `
 
+Run the below command to run the WebApp Server
+>`ng serve --proxy-config proxy.config.json`
+
 # Development server
 Run the below commands to start the development server.
 > `cd WebApp`
@@ -64,3 +67,12 @@ The getGenres/{id} API is used to fetch a particular Genre from the database bas
 
 Sample API and Sample Output
 ![Get a Particular Genre](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetParticularGenre.png)
+
+### Front End
+
+- The below modules are created as part of Sprint 1 - UI in Good Reads Web Application
+ 1. Login Page Basic Template
+ 2. Landing Homepage
+ 3. Top and Side Menu Bar
+ 4. Browse Menu Item
+ 5. Book Description
