@@ -50,7 +50,7 @@ The below API's are used to fetch the details from database and return it to the
 
 The Postman commands and sample examples can be viewed here : https://documenter.getpostman.com/view/19432934/UVeGqRHi  
 
-# 1. Get Genre API
+## 1. Get Genre API
 ###  GET localhost:8080/api/getGenres
 This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
 
@@ -61,14 +61,14 @@ Sample Output :
 ![Sample Output](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetGenerate-Sample-Response.png)
 
 
-# 2. Get Particular Genre API
+## 2. Get Particular Genre API
 ###  GET localhost:8080/api/getGenres/5
 The getGenres/{id} API is used to fetch a particular Genre from the database based on the Genre ID requested from the frontend Webpage.
 
 Sample API and Sample Output
 ![Get a Particular Genre](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetParticularGenre.png)
 
-# 3. API to Insert books into Database
+## 3. API to Insert books into Database
 ### http://localhost:8080/api/insertBook
 Method Type: POST
 API will receive a POST request from the body in JSON format. This JSON is Decoded to a struct type Book and insert the values into database books.db books table as per the user's request.
