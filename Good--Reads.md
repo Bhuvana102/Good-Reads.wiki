@@ -27,9 +27,13 @@ Run the below commands to setup the node modules
 # Development server
 Run the below commands to start the development server.
 > `cd WebApp`
+
 > `ng serve`
+
 > `cd ../backend`
+
 > `go run main.go `
+
 Navigate to http://localhost:4200/. The app will automatically reload if you change any of the source files.
 
 
