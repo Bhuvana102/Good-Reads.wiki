@@ -88,7 +88,7 @@ Sample API usage via POSTMAN
 
 ![image](https://user-images.githubusercontent.com/61014960/152610415-8d048b20-9943-4b76-a936-439fdee46489.png)
 
-### Front End
+# Front End
 
 - The below modules are created as part of Sprint 1 - UI in Good Reads Web Application
  1. Login Page Basic Template
