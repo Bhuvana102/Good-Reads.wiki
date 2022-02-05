@@ -57,3 +57,10 @@ Sample API and Sample Output
 Sample Output :
 ![Sample Output](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetGenerate-Sample-Response.png)
 
+
+# 2. Get Particular Genre API
+###  GET localhost:8080/api/getGenres/5
+This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
+
+Sample API and Sample Output
+![Get a Particular Genre](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetParticularGenre.png)
