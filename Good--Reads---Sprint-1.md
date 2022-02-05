@@ -51,8 +51,9 @@ The Postman commands and sample examples can be viewed here : https://documenter
 ###  GET localhost:8080/api/getGenres
 This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
 
+Sample API and Sample Output
+![Sample GetGenre API](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/localhost-GetGenre.png)
 
-
-
-
+Sample Output :
+![Sample Output](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetGenerate-Sample-Response.png)
 
