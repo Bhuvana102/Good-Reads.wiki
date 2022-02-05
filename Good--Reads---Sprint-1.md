@@ -37,5 +37,16 @@ Run the below commands to start the development server.
 Navigate to http://localhost:4200/. The app will automatically reload if you change any of the source files.
 
 
+# Backend
+API
+1. Get Genre API
+2. Get Particular Genre API
+3. Get Books based on Genre
+4. Insert Books into Database
+
+# 1. Get Genre API
+
+https://documenter.getpostman.com/view/19432934/UVeGqRHi 
+
 
 
