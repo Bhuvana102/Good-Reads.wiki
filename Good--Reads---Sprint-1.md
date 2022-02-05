@@ -71,12 +71,22 @@ Sample API and Sample Output
 # 3. API to Insert books into Database
 ### http://localhost:8080/api/insertBook
 Method Type: POST
-API will receive a POST request from the body in JSON format. This JSON is Decoded to a struct type Book and insert the values into database books.db books table as per the users request.
+API will receive a POST request from the body in JSON format. This JSON is Decoded to a struct type Book and insert the values into database books.db books table as per the user's request.
 
 Sample API usage via POSTMAN
+
 ![image](https://user-images.githubusercontent.com/61014960/152491281-6dc95cd0-635e-4994-87f8-e0f8d6e4a651.png)
 
 After the insertion API will return values in JSON format of the information inserted in DB and the ID generated for the book.
+
+# 4. API to fetch Books from the Database tagged with requested GenreID
+### http://localhost:8080/api/fetchGenreBooks?id=5
+
+API will receive a request with Genre ID query in URL string and returns a array of all the books in DB tagged with the requested Genre ID in JSON format.
+
+Sample API usage via POSTMAN
+
+
 
 ### Front End
 
