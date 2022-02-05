@@ -60,7 +60,7 @@ Sample Output :
 
 # 2. Get Particular Genre API
 ###  GET localhost:8080/api/getGenres/5
-This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
+The getGenres/{id} API is used to fetch a particular Genre from the database based on the Genre ID requested from the frontend Webpage.
 
 Sample API and Sample Output
 ![Get a Particular Genre](https://github.com/Bhuvana102/Good-Reads/blob/main/Wiki-Images/GetParticularGenre.png)
