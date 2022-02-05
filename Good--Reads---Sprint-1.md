@@ -38,15 +38,21 @@ Navigate to http://localhost:4200/. The app will automatically reload if you cha
 
 
 # Backend
-API
+API :: 
+The below API's are used to fetch the details from database and return it to the calling API so that data in FRONTEND can be rendered based on the data stored in BACKEND
 1. Get Genre API
 2. Get Particular Genre API
 3. Get Books based on Genre
 4. Insert Books into Database
 
-# 1. Get Genre API
+The Postman commands and sample examples can be viewed here : https://documenter.getpostman.com/view/19432934/UVeGqRHi  
 
-https://documenter.getpostman.com/view/19432934/UVeGqRHi 
+# 1. Get Genre API
+# GET localhost:8080/api/getGenres
+This getGenres API is used to fetch all the Genres Present in The Genres Table from the Database.
+
+
+
 
 
 
