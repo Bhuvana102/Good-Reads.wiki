@@ -16,6 +16,7 @@ For this project, we will be creating a web application for all the bibliophiles
   3. NodeJs 
   4. Typescript
   5. Golang
+  6. SQLITE3
 
 # Tools used
 This project was generated with Angular Material for FrontEnd and Golang for backend
